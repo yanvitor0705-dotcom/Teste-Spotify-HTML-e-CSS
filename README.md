@@ -1,1 +1,1 @@
-Teste da Hud do Spotify usando HTML e CSS
+Teste da Hud do Spotify usando HTML, CSS e Java Script
